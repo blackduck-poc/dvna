@@ -5,7 +5,7 @@ LABEL MAINTAINER "Subash SN"
 
 WORKDIR /app
 
-COPY . .
+COPY . . .
 
 RUN chmod +x /app/entrypoint.sh \
 	&& npm install
